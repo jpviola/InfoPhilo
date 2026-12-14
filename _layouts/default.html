@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='24' font-family='Georgia' font-weight='bold' font-size='22' fill='%23f4f1ea' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="cabecera">
+  <div class="franja">
+    <span id="fecha-hoy">{{ site.time | date: "%d/%m/%Y" }}</span>
+    <span>{{ site.tagline }}</span>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  </div>
+  <a class="marca" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav class="menu" aria-label="Secciones">
+    <a href="{{ '/' | relative_url }}">Tapa</a>
+    <a href="{{ '/#buscar' | relative_url }}">Buscar</a>
+    <a href="{{ '/boletines/' | relative_url }}">Boletines</a>
+    <a href="{{ '/notas/' | relative_url }}">Notas</a>
+    <a href="{{ '/acerca/' | relative_url }}">Acerca</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="pie">
+  <p><b>{{ site.title }}</b> reúne convocatorias publicadas por revistas, sociedades, agregadores y programas de becas. Las fechas límite se detectan automáticamente: confirmalas siempre en la página oficial.</p>
+  {% if site.data.fuentes.actualizado %}<p>Última actualización: {{ site.data.fuentes.actualizado | date: "%d/%m/%Y" }} · {{ site.data.fuentes.ok }} de {{ site.data.fuentes.total }} fuentes revisadas.</p>{% endif %}
+</footer>
+<script src="{{ '/assets/js/buscador.js' | relative_url }}" defer></script>
+</body>
+</html>

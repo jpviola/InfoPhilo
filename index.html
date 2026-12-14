@@ -1,0 +1,73 @@
+---
+layout: default
+title: Convocatorias de filosofía
+---
+{% assign notas = site.posts | where: "categoria", "nota" %}
+{% assign destacadas = notas | where: "destacada", true %}
+{% assign boletines = site.posts | where: "categoria", "boletin" %}
+{% if destacadas.size > 0 %}{% assign tapa = destacadas.first %}{% else %}{% assign tapa = site.posts.first %}{% endif %}
+
+<section class="tapa">
+  {% if tapa %}
+  <article class="destacada">
+    <a href="{{ tapa.url | relative_url }}" class="foto"><img src="{{ tapa.image | default: '/assets/img/portada.jpg' | relative_url }}" alt="{{ tapa.image_alt | default: tapa.title }}"></a>
+    <p class="seccion">{% if tapa.categoria == "boletin" %}Boletín semanal{% else %}Nota{% endif %} · {{ tapa.date | date: "%d/%m/%Y" }}</p>
+    <h1><a href="{{ tapa.url | relative_url }}">{{ tapa.title }}</a></h1>
+    {% if tapa.resumen %}<p class="bajada">{{ tapa.resumen }}</p>{% endif %}
+  </article>
+  {% endif %}
+  {% include cierres.html %}
+</section>
+
+{% if boletines.size > 0 %}
+<section class="aviso">
+  <a href="{{ boletines.first.url | relative_url }}"><b>{{ boletines.first.title }}</b> — {{ boletines.first.resumen }}</a>
+</section>
+{% endif %}
+
+<section class="columnas">
+  {% assign secciones = "revista:Revistas y dossiers|congreso:Congresos|beca:Becas y financiamiento" | split: "|" %}
+  {% for s in secciones %}
+    {% assign par = s | split: ":" %}
+    {% assign lista = site.data.convocatorias | where: "tipo", par[0] | sort: "relevancia" | reverse %}
+    <div class="columna">
+      <h2>{{ par[1] }}</h2>
+      {% for c in lista limit: 5 %}{% include convocatoria.html c=c %}{% else %}<p class="vacio">Sin convocatorias abiertas por ahora.</p>{% endfor %}
+    </div>
+  {% endfor %}
+</section>
+
+<section class="buscar" id="buscar">
+  <h2>Todas las convocatorias</h2>
+  <div class="controles">
+    <input type="search" id="q" placeholder="Buscar: Lévinas, Husserl, ética, dossier, beca…" aria-label="Buscar convocatorias">
+    <select id="tipo" aria-label="Tipo">
+      <option value="">Todos los tipos</option>
+      <option value="revista">Revistas y dossiers</option>
+      <option value="congreso">Congresos</option>
+      <option value="beca">Becas y financiamiento</option>
+      <option value="otro">Otras</option>
+    </select>
+    <select id="orden" aria-label="Ordenar">
+      <option value="fecha">Por fecha límite</option>
+      <option value="rel">Por relevancia</option>
+    </select>
+  </div>
+  <p class="cuenta" id="cuenta"></p>
+  <div id="lista" class="lista">
+    {% assign todas = site.data.convocatorias | sort: "fecha_limite" %}
+    {% for c in todas %}{% include convocatoria.html c=c %}{% endfor %}
+  </div>
+  <script type="application/json" id="datos">{{ site.data.convocatorias | jsonify | replace: "</", "<\/" }}</script>
+</section>
+
+<section class="dos">
+  <div>
+    <h2>Boletines</h2>
+    <ul class="indice">{% for p in boletines limit: 5 %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% else %}<li>El primer boletín sale el próximo lunes.</li>{% endfor %}</ul>
+  </div>
+  <div>
+    <h2>Notas</h2>
+    <ul class="indice">{% for p in notas limit: 5 %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+  </div>
+</section>

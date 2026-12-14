@@ -1,0 +1,19 @@
+---
+layout: default
+title: Notas
+permalink: /notas/
+---
+<section class="archivo">
+  <h1>Notas</h1>
+  <div class="tarjetas">
+  {% assign notas = site.posts | where: "categoria", "nota" %}
+  {% for p in notas %}
+    <article class="tarjeta">
+      <a href="{{ p.url | relative_url }}"><img src="{{ p.image | default: '/assets/img/portada.jpg' | relative_url }}" alt="{{ p.image_alt | default: p.title }}"></a>
+      <p class="fecha">{{ p.date | date: "%d/%m/%Y" }}</p>
+      <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+      {% if p.resumen %}<p>{{ p.resumen }}</p>{% endif %}
+    </article>
+  {% endfor %}
+  </div>
+</section>

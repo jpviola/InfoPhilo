@@ -1,0 +1,36 @@
+title: InfoPhilo
+tagline: Convocatorias de filosofía, cada lunes
+description: >-
+  Call for papers, dossiers, congresos, becas y financiamiento en filosofía, con prioridad para la
+  fenomenología. Un boletín nuevo cada lunes.
+lang: es_AR
+locale: es_AR
+url: https://jpviola.github.io
+baseurl: /InfoPhilo
+timezone: America/Argentina/Buenos_Aires
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope: {path: ""}
+    values:
+      layout: default
+      image: /assets/img/portada.jpg
+  - scope: {path: "", type: posts}
+    values:
+      layout: post
+
+exclude:
+  - docs
+  - scripts
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
