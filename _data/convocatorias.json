@@ -1,5 +1,19 @@
 [
  {
+  "titulo": "CFP: Annual Meeting of The Canadian Philosophical Association",
+  "url": "https://philevents.org/event/show/153749",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-14",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
   "titulo": "CFP: Call for Papers (Special Issue) - Play and Phenomenology: World, Symbol, Resistance",
   "url": "https://philevents.org/event/show/155793",
   "tipo": "revista",
@@ -16,7 +30,27 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 16.0
+  "relevancia": 16
+ },
+ {
+  "titulo": "CFP: 2027 Uehiro Philosophy Graduate Student Conference: The Self & The Other",
+  "url": "https://philevents.org/event/show/152405",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-15",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "aesthetics",
+   "epistemolog",
+   "ethics",
+   "intersubjectivity",
+   "phenomenolog",
+   "philosoph",
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 14
  },
  {
   "titulo": "Call for Papers – Play and Phenomenology: World, Symbol, Resistance",
@@ -32,7 +66,227 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 12.0
+  "relevancia": 12
+ },
+ {
+  "titulo": "CFP: Graduate Workshop in the Political Philosophy of Work",
+  "url": "https://philevents.org/event/show/155321",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-15",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics",
+   "philosoph",
+   "politica",
+   "political philosophy"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 5
+ },
+ {
+  "titulo": "CFA: Conference on Humor and Philosophy (CHaP)",
+  "url": "https://philevents.org/event/show/152613",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-15",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: 50th Annual Ancient Philosophy Workshop",
+  "url": "https://philevents.org/event/show/154485",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-15",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: North American Summer School in Logic, Language, and Information (NASSLLI)",
+  "url": "https://philevents.org/event/show/155477",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-18",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "logic",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: 2027 University of Kentucky Graduate Philosophy Conference: Language and World",
+  "url": "https://philevents.org/event/show/154081",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-19",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "continental",
+   "metaphysics",
+   "phenomenolog",
+   "philosoph",
+   "philosophy of religion"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 12
+ },
+ {
+  "titulo": "CFP: Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
+  "url": "https://philevents.org/event/show/157157",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-20",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "ethics",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Fordham Philosophy Graduate Student Conference: The Human Function",
+  "url": "https://philevents.org/event/show/155505",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-21",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics",
+   "philosoph",
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 5
+ },
+ {
+  "titulo": "CFP: 2nd Annual McGill Graduate Philosophy Conference",
+  "url": "https://philevents.org/event/show/156181",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-30",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "continental",
+   "epistemolog",
+   "ethics",
+   "metaphysics",
+   "philosoph",
+   "politica",
+   "political philosophy"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 10
+ },
+ {
+  "titulo": "CFP: 6th Workshop on AI & Epistemology",
+  "url": "https://philevents.org/event/show/156273",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-30",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "CFP: University of Iowa Graduate Philosophy Conference",
+  "url": "https://philevents.org/event/show/155789",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-30",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "CFP: Colorado State University Graduate Student Conference – Understudied and Underrepresented Philosophies",
+  "url": "https://philevents.org/event/show/151245",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "aesthetics",
+   "continental",
+   "epistemolog",
+   "ethics",
+   "metaphysics",
+   "philosoph",
+   "philosophy of religion",
+   "politica",
+   "political philosophy"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 13
+ },
+ {
+  "titulo": "CFP: Wittgenstein on Ethics and Aesthetics: Historical, Systematic, and Contemporary Perspectives_CfP",
+  "url": "https://philevents.org/event/show/154225",
+  "tipo": "revista",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "aesthetics",
+   "ethics",
+   "levinas",
+   "logic",
+   "philosoph",
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 13
+ },
+ {
+  "titulo": "CFP: Time and the History of Philosophy",
+  "url": "https://philevents.org/event/show/157209",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "ethics",
+   "metaphysics",
+   "philosoph",
+   "politica",
+   "political philosophy"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 8
  },
  {
   "titulo": "CFP: Hermeneutical Reviews",
@@ -48,7 +302,24 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 5.0
+  "relevancia": 6
+ },
+ {
+  "titulo": "CFP: Social Norms: Ontology, Applications and Critique",
+  "url": "https://philevents.org/event/show/155445",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "metaphysics",
+   "ontolog",
+   "philosoph",
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 6
  },
  {
   "titulo": "CFP: AGATHEOS – European Journal for Philosophy of Religion",
@@ -63,7 +334,198 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 3.0
+  "relevancia": 5
+ },
+ {
+  "titulo": "CFP: Interpreting the New Heidegger",
+  "url": "https://philevents.org/event/show/147801",
+  "tipo": "revista",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "heidegger",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 5
+ },
+ {
+  "titulo": "CFP: Economic Cosmologies and Ethics in Islamic Scholarship",
+  "url": "https://philevents.org/event/show/154333",
+  "tipo": "beca",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Vital Frontiers: Political Myth and Apocalyptic Imaginaries in Silicon Valley",
+  "url": "https://philevents.org/event/show/156069",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: The Biennial Conference of the Asian Network for the Philosophy of the Social Sciences 2027 (ANPOSS 2027)",
+  "url": "https://philevents.org/event/show/152193",
+  "tipo": "congreso",
+  "fecha_limite": "2026-12-31",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: UC Irvine DOP-LPS Graduate Philosophy Conference",
+  "url": "https://philevents.org/event/show/156005",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics",
+   "logic",
+   "philosoph",
+   "politica",
+   "political philosophy"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 7
+ },
+ {
+  "titulo": "CFP: Florida State University's Minorities and Philosophy Annual Graduate Philosophy Conference",
+  "url": "https://philevents.org/event/show/152389",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "CFP: Analytic Approaches to the History of Philosophy",
+  "url": "https://philevents.org/event/show/152173",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "metaphysics",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "CFP: Philosophy in the Ozarks Graduate Conference",
+  "url": "https://philevents.org/event/show/155865",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Harvard-MIT Graduate Philosophy Conference 2027",
+  "url": "https://philevents.org/event/show/155493",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: 77th Annual Meeting of the New Mexico-Texas Philosophical Society",
+  "url": "https://philevents.org/event/show/153349",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: 2027 Political Concepts Graduate Conference",
+  "url": "https://philevents.org/event/show/156329",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-01",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph",
+   "politica",
+   "political philosophy"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Ohio Philosophical Association 2027 Annual Meeting",
+  "url": "https://philevents.org/event/show/155157",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-04",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: 29th Annual Rocky Mountain Philosophy Conference",
+  "url": "https://philevents.org/event/show/151149",
+  "tipo": "congreso",
+  "fecha_limite": "2027-01-04",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
  },
  {
   "titulo": "CFP: Toronto Working Group in Philosophy of Religion Online Conference",
@@ -78,7 +540,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 3.0
+  "relevancia": 5
  },
  {
   "titulo": "CFP: CFP Discipline Filosofiche, XXXVII, 1, 2027: Phenomenological Analyses of Emotions in their Ontological and Metaphysical Implications, ed. by Giuliana Mancuso",
@@ -99,28 +561,88 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 27.0
+  "relevancia": 27
  },
  {
-  "titulo": "CFP: Https://www.disciplinefilosofiche.it/en/discipline-filosofiche-xxxvii-1-2027-le-analisi-fenomenologiche-delle-emozioni-nelle-loro-implicazioni-ontologiche-e-metafisiche-a-cura-di-giuliana-mancuso/",
-  "url": "https://philevents.org/event/show/145582",
-  "tipo": "revista",
-  "fecha_limite": "2027-01-16",
-  "fuente": "PhilEvents – CFPs de publicaciones",
+  "titulo": "CFP: 1st Interpersonal Philosophy Network Workshop",
+  "url": "https://philevents.org/event/show/154325",
+  "tipo": "congreso",
+  "fecha_limite": "2027-04-02",
+  "fuente": "PhilEvents – CFPs de congresos",
   "region": "Internacional",
   "temas": [
-   "fenomenolog",
-   "heidegger",
-   "husserl",
-   "intersubjectivity",
-   "levinas",
-   "merleau-ponty",
-   "phenomenolog",
-   "philosophy"
+   "epistemolog",
+   "ethics",
+   "philosoph"
   ],
   "resumen": "",
-  "nueva": false,
-  "relevancia": 27.0
+  "nueva": true,
+  "relevancia": 5
+ },
+ {
+  "titulo": "CFP: Philosophy of Freedom",
+  "url": "https://philevents.org/event/show/154633",
+  "tipo": "congreso",
+  "fecha_limite": "2027-04-16",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics",
+   "philosoph",
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 5
+ },
+ {
+  "titulo": "CFP: Philosophica III – Objects and Metaphysics – PhilEvents",
+  "url": "https://philevents.org/event/show/155969",
+  "tipo": "otro",
+  "fecha_limite": "2027-04-20",
+  "fuente": "Daily Nous – Calls for Papers / Grants",
+  "region": "Internacional",
+  "temas": [
+   "logic",
+   "metaphysics",
+   "ontolog",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 6
+ },
+ {
+  "titulo": "CFP: 7th Annual NYU Philosophical Bioethics Workshop",
+  "url": "https://philevents.org/event/show/154989",
+  "tipo": "congreso",
+  "fecha_limite": "2027-04-23",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "ethics",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "CFP (Final Call): CLMPST 2027: The 18th edition of the International Congress of Logic, Methodology and Philosophy of Science and Technology",
+  "url": "https://philevents.org/event/show/151993",
+  "tipo": "congreso",
+  "fecha_limite": "2027-08-23",
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "logic",
+   "philosoph",
+   "politica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 6
  },
  {
   "titulo": "La subjetividad reconsiderada más allá del hiato en la cultura. Responsabilidad ante la crisis del 2020",
@@ -149,7 +671,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 48.0
+  "relevancia": 48
  },
  {
   "titulo": "CFP: Heidegger y la filosofía francesa",
@@ -176,7 +698,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 34.0
+  "relevancia": 34
  },
  {
   "titulo": "Estelas de Kant, su legado en la Filosofía Continental Contemporánea",
@@ -203,7 +725,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 33.0
+  "relevancia": 33
  },
  {
   "titulo": "Fenomenología y hermenéutica de las emociones",
@@ -226,7 +748,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 30.0
+  "relevancia": 30
  },
  {
   "titulo": "Tiempo, generatividad y sorpresa - Círculo Peruano de Fenomenología y Hermenéutica - CIPHER PUCPCírculo Peruano de Fenomenología y Hermenéutica - CIPHER PUCP",
@@ -246,7 +768,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 26.0
+  "relevancia": 26
  },
  {
   "titulo": "Seminario SEFE + Asamblea General",
@@ -267,7 +789,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 25.0
+  "relevancia": 25
  },
  {
   "titulo": "Democracia, ecología, tecnología. La fenomenología y la hermenéutica ante la “nueva invisibilidad”",
@@ -287,7 +809,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 22.0
+  "relevancia": 22
  },
  {
   "titulo": "Dossier Monográfico Antropología y generatividad: Husserl, Blumenberg y Steinbock",
@@ -304,7 +826,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 17.0
+  "relevancia": 17
  },
  {
   "titulo": "Antropología y cultura. En conmemoración de los 100 años de Renovación del hombre y la cultura",
@@ -320,7 +842,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 11.0
+  "relevancia": 11
  },
  {
   "titulo": "La actualidad de la fenomenología y la hermenéutica",
@@ -336,7 +858,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 11.0
+  "relevancia": 11
  },
  {
   "titulo": "Acta fenomenológica latinoamericana",
@@ -351,7 +873,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 8.0
+  "relevancia": 8
  },
  {
   "titulo": "Convocatoria de trabajos (call for papers). Investigaciones Fenomenológicas nº 23, 2026.",
@@ -365,7 +887,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 7.0
+  "relevancia": 7
  },
  {
   "titulo": "Call for Papers para Investigaciones Fenomenológicas número 22",
@@ -379,7 +901,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 7.0
+  "relevancia": 7
  },
  {
   "titulo": "Call for Papers Investigaciones Fenomenológicas nº 21",
@@ -393,7 +915,7 @@
   ],
   "resumen": "",
   "nueva": false,
-  "relevancia": 7.0
+  "relevancia": 7
  },
  {
   "titulo": "Novedades en DAAD Argentina – buscador de becas",
@@ -405,6 +927,512 @@
   "temas": [],
   "resumen": "",
   "nueva": false,
-  "relevancia": 6.0
+  "relevancia": 6
+ },
+ {
+  "titulo": "British Society for the History of Philosophy Annual Conference",
+  "url": "https://philevents.org/search/index?search=true&series=British+Society+for+the+History+of+Philosophy+Annual+Conference&hostName=University+of+Warwick",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "metaphysics",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 5
+ },
+ {
+  "titulo": "University of Kentucky Graduate Philosophy Conference",
+  "url": "https://philevents.org/search/index?search=true&series=University+of+Kentucky+Graduate+Philosophy+Conference&hostName=University+of+Kentucky",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "metaphysics",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "Upcoming events at Mid-South Philosophy Conference",
+  "url": "https://philevents.org/search/host/23477",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog",
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 4
+ },
+ {
+  "titulo": "31st annual Villanova Philosophy Graduate Student Conference",
+  "url": "https://philevents.org/search/index?search=true&series=31st+annual+Villanova+Philosophy+Graduate+Student+Conference+&hostName=Villanova+University",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Activating Antiquities: Receptions of Ancient Philosophy",
+  "url": "https://philevents.org/event/show/156237",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "NSSR Philosophy Graduate Conference",
+  "url": "https://philevents.org/search/index?search=true&series=NSSR+Philosophy+Graduate+Conference&hostName=The+New+School+for+Social+Research",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de congresos",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: The Athens MA in Ancient Philosophy, Call for Applications (Phase I)",
+  "url": "https://philevents.org/event/show/154849",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Call for Abstracts - New Topics in the Philosophy of QFT in Pittsburgh, PA",
+  "url": "https://philevents.org/event/show/155453",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Etica-mente",
+  "url": "https://philevents.org/event/show/149405",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "etica"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Logic and AI: an interdisciplinary approach",
+  "url": "https://philevents.org/event/show/153701",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "logic"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Special Issue on \"World-Building\" // Numéro Spécial sur « World-Building » - Voir Dire: Journal of Philosophy / Revue de philosophie",
+  "url": "https://philevents.org/event/show/155429",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Auslegung: Journal of Philosophy",
+  "url": "https://philevents.org/event/show/154697",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Plausible Deniability. The Philosophy of Strategic Ambiguity",
+  "url": "https://philevents.org/event/show/156653",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Balkan Journal of Philosophy Special Issue on “THEORETICAL RATIONALITY AND PRACTICAL REASON”",
+  "url": "https://philevents.org/event/show/147669",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Rilke and Philosophy – Historical and Systematic Analyses",
+  "url": "https://philevents.org/event/show/152537",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Philosophy of Brazilian Religions/ Open Theology",
+  "url": "https://philevents.org/event/show/152397",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Social Philosophy Today",
+  "url": "https://philevents.org/event/show/156693",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: The Bloomsbury Guides to Philosophy Teaching: The Latest Research Made Classroom Ready",
+  "url": "https://philevents.org/event/show/143610",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Humans and AI - Royal Institute of Philosophy Essay Prize 2026",
+  "url": "https://philevents.org/event/show/153845",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: CFP: Formal Epistemology Workshop (FEW)",
+  "url": "https://philevents.org/event/show/155181",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "epistemolog"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly",
+  "url": "https://philevents.org/event/show/149937",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Derrick Bell and the History of Africana Philosophy",
+  "url": "https://philevents.org/event/show/153629",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Topical Collection: Waiting for Robot: Toward a Philosophy of Technological Failure Artificial Life (MIT Press)",
+  "url": "https://philevents.org/event/show/152569",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: University of Chicago Philosophy Review",
+  "url": "https://philevents.org/event/show/156397",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: Synthese Topical Collection: Against the Grain: Developing the Prospects of Non-Naturalistic Metaphysics of Science",
+  "url": "https://philevents.org/event/show/149717",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "metaphysics"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: GISME Prize in Markets and Ethics",
+  "url": "https://philevents.org/event/show/127434",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "PhilEvents – CFPs de publicaciones",
+  "region": "Internacional",
+  "temas": [
+   "ethics"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "CFP: SPEP 65",
+  "url": "https://www.spep.org/website/wp-content/uploads/2026/11/2027-SPEP-CFP.pdf",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "SPEP – Calls for Papers",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "Journal of Speculative Philosophy SPEP Special Issues",
+  "url": "https://www.spep.org/website/resources/journal-of-speculative-philosophy/",
+  "tipo": "revista",
+  "fecha_limite": null,
+  "fuente": "SPEP – Calls for Papers",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "APR website for the Issue",
+  "url": "https://think.taylorandfrancis.com/special_issues/purakau-as-philosophy-indigenous-philosophies-as-pluralizing-the-purpose-and-practice-of-philosophy/?_gl=1*19fvghy*_gcl_au*MTQ0NzU2MDcyNi4xNzgyMjIzMDQ1Li0uLS4xNzg0NTU5OTc0LjE4MDAwNTkxMzIuMTc4NjYxMTMwNi4xNzg2NjExMzA2*_ga*MTMwMzE3ODQ4LjE3NTQ5ODA5MzQ.*_ga_0HYE8YG0M6*czE3ODY2MTEzMDYkbzE0JGcwJHQxNzg2NjExMzA2JGo2MCRsMCRoMA..",
+  "tipo": "otro",
+  "fecha_limite": null,
+  "fuente": "Daily Nous – Calls for Papers / Grants",
+  "region": "Internacional",
+  "temas": [
+   "philosoph"
+  ],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "Beca Predoctoral en Center for Subjectivity Research",
+  "url": "https://sefe.es/2026/10/19/beca-predoctoral-en-center-for-subjectivity-research/",
+  "tipo": "beca",
+  "fecha_limite": null,
+  "fuente": "SEFE – Sociedad Española de Fenomenología",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "Cierra la VIII convocatoria de los Premios Universidad, Conocimiento y Agenda 2030",
+  "url": "https://www.fundacioncarolina.es/cierra-la-viii-convocatoria-de-los-premios-universidad-conocimiento-y-agenda-2030/",
+  "tipo": "beca",
+  "fecha_limite": null,
+  "fuente": "Fundación Carolina – convocatorias",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "El Programa de Movilidad e Itinerarios Formativos en Derechos Humanos culmina su periodo de prácticas en organizaciones sociales, universidades y medios de comunicación",
+  "url": "https://www.fundacioncarolina.es/el-programa-de-movilidad-e-itinerarios-formativos-en-derechos-humanos-culmina-su-periodo-de-practicas-en-organizaciones-sociales-y-medios-de-comunicacion/",
+  "tipo": "beca",
+  "fecha_limite": null,
+  "fuente": "Fundación Carolina – convocatorias",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "Fundación Carolina celebra el encuentro «Evaluación de impacto para aprender y mejorar» con fundaciones de su Patronato",
+  "url": "https://www.fundacioncarolina.es/fundacion-carolina-celebra-el-encuentro-evaluacion-de-impacto-para-aprender-y-mejorar-con-fundaciones-de-su-patronato/",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "Fundación Carolina – convocatorias",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "Encuentro de la Red Carolina en la Embajada de España en Chile",
+  "url": "https://www.fundacioncarolina.es/encuentro-de-la-red-carolina-en-la-embajada-de-espana-en-chile/",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "Fundación Carolina – convocatorias",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "\"Movilidad humana en la Corte Interamericana de Derechos Humanos: derechos fuertes en un dominio reservado\"",
+  "url": "https://www.fundacioncarolina.es/catalogo/movilidad-humana-en-la-corte-interamericana-de-derechos-humanos-derechos-fuertes-en-un-dominio-reservado/",
+  "tipo": "beca",
+  "fecha_limite": null,
+  "fuente": "Fundación Carolina – convocatorias",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "El Encuentro Empresarial Iberoamericano: una importante herramienta de integración regional",
+  "url": "https://www.fundacioncarolina.es/el-encuentro-empresarial-iberoamericano-una-importante-herramienta-de-integracion-regional/",
+  "tipo": "congreso",
+  "fecha_limite": null,
+  "fuente": "Fundación Carolina – convocatorias",
+  "region": "España",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
+ },
+ {
+  "titulo": "Convocatoria de Becas Ernst Mach en Austria",
+  "url": "https://www.argentina.gob.ar/noticias/convocatoria-de-becas-ernst-mach-en-austria",
+  "tipo": "beca",
+  "fecha_limite": null,
+  "fuente": "Campus Argentina Global – becas en el exterior",
+  "region": "Internacional",
+  "temas": [],
+  "resumen": "",
+  "nueva": true,
+  "relevancia": 3
  }
 ]
