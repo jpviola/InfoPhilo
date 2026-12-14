@@ -18,7 +18,7 @@ reemplaza los datos de `_data/` y publica un **boletín semanal** en `_posts/`. 
    ---
    title: El título de la nota
    categoria: nota
-   resumen: Una o dos líneas que aparecen en la tapa y al compartir en redes.
+   description: Una o dos líneas que aparecen en la tapa y al compartir en redes.
    image: /assets/img/husserl-archivo.jpg
    image_alt: Descripción breve de la foto
    image_credito: Foto: Nombre del autor (licencia)

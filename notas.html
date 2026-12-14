@@ -12,7 +12,7 @@ permalink: /notas/
       <a href="{{ p.url | relative_url }}"><img src="{{ p.image | default: '/assets/img/portada.jpg' | relative_url }}" alt="{{ p.image_alt | default: p.title }}"></a>
       <p class="fecha">{{ p.date | date: "%d/%m/%Y" }}</p>
       <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-      {% if p.resumen %}<p>{{ p.resumen }}</p>{% endif %}
+      {% assign bajada = p.description | default: p.resumen %}{% if bajada %}<p>{{ bajada }}</p>{% endif %}
     </article>
   {% endfor %}
   </div>

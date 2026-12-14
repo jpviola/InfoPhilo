@@ -2,6 +2,7 @@
 title: "Boletín del 14/12/2026"
 categoria: "boletin"
 resumen: "71 convocatorias nuevas y 40 con fecha límite abierta."
+description: "71 convocatorias nuevas y 40 con fecha límite abierta."
 ---
 
 ## Nuevas esta semana

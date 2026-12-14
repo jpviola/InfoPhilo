@@ -1,0 +1,4 @@
+[
+ {"titulo": "CFP: Philosophy <img src=x onerror=alert(1)>", "url": "https://ej.org/a", "tipo": "revista", "fecha_limite": "2099-01-01", "fuente": "<b>Fuente</b>", "region": "", "temas": ["philosoph"], "resumen": "<script>alert(2)</script>", "nueva": true, "relevancia": 3},
+ {"titulo": "CFP: comentario <!-- <script> trampa", "url": "javascript:alert(3)", "tipo": "congreso", "fecha_limite": "2099-01-02", "fuente": "X", "region": "", "temas": [], "resumen": "", "nueva": false, "relevancia": 3}
+]

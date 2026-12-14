@@ -2,7 +2,7 @@
 layout: post
 title: Acerca de InfoPhilo
 permalink: /acerca/
-resumen: Qué es este sitio, de dónde salen las convocatorias y cómo se eligen.
+description: Qué es este sitio, de dónde salen las convocatorias y cómo se eligen.
 ---
 **InfoPhilo** reúne cada semana convocatorias abiertas de filosofía: call for papers, dossiers de revistas, congresos, becas y financiamiento. Le da prioridad a la **fenomenología** (Husserl, Lévinas, Merleau-Ponty, alteridad, temporalidad, intersubjetividad), sin dejar de lado el resto de la filosofía.
 

@@ -3,7 +3,7 @@
   {% assign con_fecha = site.data.convocatorias | where_exp: "c", "c.fecha_limite" | sort: "fecha_limite" %}
   <ol>
   {% for c in con_fecha limit: 8 %}
-    <li data-fecha="{{ c.fecha_limite }}"><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.titulo }}</a>
+    <li data-fecha="{{ c.fecha_limite | escape }}"><a href="{% include enlace_seguro.html url=c.url %}" target="_blank" rel="noopener">{{ c.titulo | escape }}</a>
       <span class="dias">{{ c.fecha_limite | date: "%d/%m" }}</span></li>
   {% else %}
     <li>No hay cierres con fecha detectada esta semana.</li>

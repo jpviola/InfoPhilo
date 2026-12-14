@@ -1,5 +1,5 @@
-{% assign c = include.c %}<article class="conv" data-fecha="{{ c.fecha_limite }}">
-  <h4><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.titulo }}</a></h4>
-  <p class="meta">{% if c.fecha_limite %}<span class="cierre">Cierra el {{ c.fecha_limite | date: "%d/%m/%Y" }}</span>{% else %}<span class="cierre">Sin fecha detectada</span>{% endif %} · {{ c.fuente }}</p>
-  {% if c.resumen != "" %}<p class="resumen">{{ c.resumen }}</p>{% endif %}
+{% assign c = include.c %}<article class="conv" data-fecha="{{ c.fecha_limite | escape }}">
+  <h4><a href="{% include enlace_seguro.html url=c.url %}" target="_blank" rel="noopener">{{ c.titulo | escape }}</a></h4>
+  <p class="meta">{% if c.fecha_limite %}<span class="cierre">Cierra el {{ c.fecha_limite | date: "%d/%m/%Y" }}</span>{% else %}<span class="cierre">Sin fecha detectada</span>{% endif %} · {{ c.fuente | escape }}</p>
+  {% if c.resumen != "" %}<p class="resumen">{{ c.resumen | escape }}</p>{% endif %}
 </article>

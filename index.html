@@ -13,7 +13,7 @@ title: Convocatorias de filosofía
     <a href="{{ tapa.url | relative_url }}" class="foto"><img src="{{ tapa.image | default: '/assets/img/portada.jpg' | relative_url }}" alt="{{ tapa.image_alt | default: tapa.title }}"></a>
     <p class="seccion">{% if tapa.categoria == "boletin" %}Boletín semanal{% else %}Nota{% endif %} · {{ tapa.date | date: "%d/%m/%Y" }}</p>
     <h1><a href="{{ tapa.url | relative_url }}">{{ tapa.title }}</a></h1>
-    {% if tapa.resumen %}<p class="bajada">{{ tapa.resumen }}</p>{% endif %}
+    {% assign bajada = tapa.description | default: tapa.resumen %}{% if bajada %}<p class="bajada">{{ bajada }}</p>{% endif %}
   </article>
   {% endif %}
   {% include cierres.html %}
@@ -21,7 +21,7 @@ title: Convocatorias de filosofía
 
 {% if boletines.size > 0 %}
 <section class="aviso">
-  <a href="{{ boletines.first.url | relative_url }}"><b>{{ boletines.first.title }}</b> — {{ boletines.first.resumen }}</a>
+  <a href="{{ boletines.first.url | relative_url }}"><b>{{ boletines.first.title }}</b> — {{ boletines.first.description | default: boletines.first.resumen }}</a>
 </section>
 {% endif %}
 
@@ -58,7 +58,7 @@ title: Convocatorias de filosofía
     {% assign todas = site.data.convocatorias | sort: "fecha_limite" %}
     {% for c in todas %}{% include convocatoria.html c=c %}{% endfor %}
   </div>
-  <script type="application/json" id="datos">{{ site.data.convocatorias | jsonify | replace: "</", "<\/" }}</script>
+  <script type="application/json" id="datos">{{ site.data.convocatorias | jsonify | replace: "<", "\u003c" }}</script>
 </section>
 
 <section class="dos">

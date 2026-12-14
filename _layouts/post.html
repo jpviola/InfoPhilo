@@ -4,7 +4,7 @@ layout: default
 <article class="articulo">
   <p class="seccion">{% if page.categoria == "boletin" %}Boletín semanal{% else %}Nota{% endif %}</p>
   <h1>{{ page.title }}</h1>
-  {% if page.resumen %}<p class="bajada">{{ page.resumen }}</p>{% endif %}
+  {% assign bajada = page.description | default: page.resumen %}{% if bajada %}<p class="bajada">{{ bajada }}</p>{% endif %}
   <p class="fecha">{{ page.date | date: "%d/%m/%Y" }}</p>
   {% if page.image and page.image != "/assets/img/portada.jpg" %}
   <figure><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}">{% if page.image_credito %}<figcaption>{{ page.image_credito }}</figcaption>{% endif %}</figure>

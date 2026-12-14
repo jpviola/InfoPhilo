@@ -8,6 +8,6 @@ permalink: /boletines/
   <p class="bajada">Cada lunes, las convocatorias nuevas de la semana y los próximos cierres.</p>
   <ul class="indice">
   {% assign boletines = site.posts | where: "categoria", "boletin" %}
-  {% for p in boletines %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="fecha">{{ p.resumen }}</span></li>{% else %}<li>Todavía no hay boletines.</li>{% endfor %}
+  {% for p in boletines %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="fecha">{{ p.description | default: p.resumen }}</span></li>{% else %}<li>Todavía no hay boletines.</li>{% endfor %}
   </ul>
 </section>

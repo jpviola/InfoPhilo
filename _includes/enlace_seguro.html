@@ -1,0 +1,1 @@
+{% comment %}Solo enlaces http(s) a sitios de terceros; cualquier otro esquema (javascript:, data:…) queda en "#".{% endcomment %}{% assign u = include.url | default: "" | strip %}{% assign ud = u | downcase %}{% assign p7 = ud | slice: 0, 7 %}{% assign p8 = ud | slice: 0, 8 %}{% if p7 == "http://" or p8 == "https://" %}{{ u | escape }}{% else %}#{% endif %}
